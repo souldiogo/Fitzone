@@ -1,4 +1,4 @@
-<img src="https://github.com/souldiogo/souldiogo/blob/d1b299c33e163397cf14e10315fb6e621113391b/banner.jpeg" width="100%">
+<img src="https://github.com/souldiogo/souldiogo/blob/6c6e91b9ef991bc42d02f87d3fddfabff6e4ccc7/FITZONE.png" width="100%">
 <div align="center">
 
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5"/>
