@@ -89,10 +89,6 @@ Sugestões, ideias e críticas construtivas são sempre bem-vindas e contribuem 
       </a>
       <a href="https://www.linkedin.com/in/marcosccastro">
         <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-      </a>
-      <a href="https://souldiogo.github.io/Portfolio/">
-        <img src="https://img.shields.io/badge/Portfólio-174A80?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfólio"/>
-      </a>
     </td>
   </tr>
 </table>
