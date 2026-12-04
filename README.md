@@ -46,7 +46,6 @@ A proposta é oferecer uma interface organizada, intuitiva e visualmente agradá
 | HTML5 | Estrutura e organização das páginas |
 | CSS3 | Estilização, layout e responsividade |
 | JavaScript | Interatividade e navegação |
-| GitHub Pages | Publicação do projeto |
 
 ## Objetivo do projeto
 
