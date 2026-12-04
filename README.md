@@ -72,20 +72,18 @@ O FITZONE é uma demonstração de interface de loja virtual, não uma plataform
 
 Sugestões, ideias e críticas construtivas são sempre bem-vindas e contribuem para a evolução do projeto.
 
-## Autor
-
+## 👨‍💻 Autor
 <table>
   <tr>
     <td align="center">
       <a href="https://github.com/souldiogo">
-        <img src="https://github.com/souldiogo.png" width="100" alt="Marcos Diogo"/>
+        <img src="https://github.com/souldiogo.png" width="100" height="100" style="border-radius:50%" alt="Foto de souldiogo"/>
       </a>
     </td>
     <td>
-      <b>Marcos Diogo</b><br>
-      Desenvolvedor web e entusiasta de tecnologia.<br><br>
+      <b>souldiogo</b><br/>
       <a href="https://github.com/souldiogo">
-        <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+        <img src="https://img.shields.io/badge/GitHub-souldiogo-181717?style=flat&logo=github" alt="GitHub"/>
       </a>
     </td>
   </tr>
