@@ -61,23 +61,6 @@ Durante o desenvolvimento, trabalhei os seguintes conceitos:
 - Interatividade com JavaScript.
 - Experiência do usuário.
 
-## Como executar localmente
-
-Clone o repositório:
-
-```bash
-git clone https://github.com/souldiogo/FITZONE.git
-```
-
-Abra a pasta do projeto e execute o arquivo `index.html` em seu navegador.
-
-Não é necessário instalar dependências.
-
-## Demonstração
-
-O projeto está disponível através do GitHub Pages.
-
-**Acesse:** https://souldiogo.github.io/Fitzone/
 
 ## Status do projeto
 
