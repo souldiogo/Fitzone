@@ -87,8 +87,6 @@ Sugestões, ideias e críticas construtivas são sempre bem-vindas e contribuem 
       <a href="https://github.com/souldiogo">
         <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
       </a>
-      <a href="https://www.linkedin.com/in/marcosccastro">
-        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </td>
   </tr>
 </table>
